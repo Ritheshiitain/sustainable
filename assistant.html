@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-CIT | Eco-AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Consistent Navigation -->
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html" class="active">Eco-AI</a>
+    </nav>
+
+    <!-- Page Container -->
+    <main class="ai-container">
+
+        <!-- Header Section -->
+        <header class="ai-header fade-in">
+            <h1>Eco-AI</h1>
+            <p class="subtitle">AI intelligence powering a smarter, sustainable campus</p>
+        </header>
+
+        <!-- Main Dashboard Content -->
+        <section class="ai-dashboard">
+
+            <!-- Section 1: Smart Insights -->
+            <div class="ai-section insights-section fade-in delay-1">
+                <div class="section-header">
+                    <h2>Smart Insights</h2>
+                    <p>Real-time analysis of campus sustainability data.</p>
+                </div>
+
+                <div class="insights-grid">
+                    <!-- Energy Prediction -->
+                    <div class="insight-card glass">
+                        <div class="insight-label">Energy Prediction</div>
+                        <div class="graph-container">
+                            <div class="bar-graph">
+                                <div class="bar" style="height: 60%; animation-delay: 0.1s;"></div>
+                                <div class="bar" style="height: 80%; animation-delay: 0.2s;"></div>
+                                <div class="bar" style="height: 45%; animation-delay: 0.3s;"></div>
+                                <div class="bar" style="height: 90%; animation-delay: 0.4s;"></div>
+                                <div class="bar" style="height: 70%; animation-delay: 0.5s;"></div>
+                            </div>
+                        </div>
+                        <div class="insight-value">-12% <span class="trend-up">Estimated Usage</span></div>
+                    </div>
+
+                    <!-- Water Usage -->
+                    <div class="insight-card glass">
+                        <div class="insight-label">Water Usage</div>
+                        <div class="wave-container">
+                            <div class="wave"></div>
+                        </div>
+                        <div class="insight-value">Normal <span class="trend-neutral">Flow Rate</span></div>
+                    </div>
+
+                    <!-- Carbon Footprint -->
+                    <div class="insight-card glass">
+                        <div class="insight-label">Carbon Footprint</div>
+                        <div class="circular-progress">
+                            <svg viewBox="0 0 36 36" class="circular-chart">
+                                <path class="circle-bg"
+                                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path class="circle" stroke-dasharray="75, 100"
+                                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            </svg>
+                            <div class="percentage">75%</div>
+                        </div>
+                        <div class="insight-value">Optimized</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: AI Monitoring System -->
+            <div class="ai-section monitoring-section fade-in delay-2">
+                <div class="section-header">
+                    <h2>AI Monitoring System</h2>
+                    <p>Live active monitoring of campus sectors.</p>
+                </div>
+                <div class="monitor-panel glass">
+                    <div class="scan-line"></div>
+                    <div class="monitor-grid">
+                        <div class="monitor-item">
+                            <span class="status-dot pulsing"></span>
+                            <span class="label">Main Building</span>
+                            <span class="status-text">Active</span>
+                        </div>
+                        <div class="monitor-item">
+                            <span class="status-dot pulsing"></span>
+                            <span class="label">Dormitories</span>
+                            <span class="status-text">Active</span>
+                        </div>
+                        <div class="monitor-item">
+                            <span class="status-dot pulsing warning"></span>
+                            <span class="label">Cafeteria</span>
+                            <span class="status-text">High Load</span>
+                        </div>
+                        <div class="monitor-item">
+                            <span class="status-dot pulsing"></span>
+                            <span class="label">Library</span>
+                            <span class="status-text">Active</span>
+                        </div>
+                    </div>
+                    <div class="terminal-text">
+                        > System initializing...<br>
+                        > AI Agents deployed.<br>
+                        > Optimizing power grid distribution...
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3: AI Recommendations -->
+            <div class="ai-section recommendations-section fade-in delay-3">
+                <div class="section-header">
+                    <h2>AI Recommendations</h2>
+                    <p>Actionable steps to reach net-zero.</p>
+                </div>
+                <div class="recommendation-list">
+                    <div class="rec-item glass">
+                        <div class="rec-icon">☀️</div>
+                        <div class="rec-content">
+                            <h3>Optimize Solar Energy Usage</h3>
+                            <p>Shift high-power tasks to 12:00 PM - 2:00 PM to utilize peak solar generation.</p>
+                        </div>
+                        <button class="action-btn">Apply</button>
+                    </div>
+                    <div class="rec-item glass">
+                        <div class="rec-icon">💧</div>
+                        <div class="rec-content">
+                            <h3>Reduce Water Wastage</h3>
+                            <p>Leak detected in Block B restrooms. Dispatch maintenance team.</p>
+                        </div>
+                        <button class="action-btn">Report</button>
+                    </div>
+                    <div class="rec-item glass">
+                        <div class="rec-icon">♻️</div>
+                        <div class="rec-content">
+                            <h3>Improve Waste Segregation</h3>
+                            <p>Contamination in recycling bins at 15%. Deploy educational reminders.</p>
+                        </div>
+                        <button class="action-btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

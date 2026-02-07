@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-CIT | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <div class="app-background">
+        <div class="ambient-light orb-1 p-orb-1"></div>
+        <div class="ambient-light orb-2 p-orb-2"></div>
+        <div class="grain-overlay"></div>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="assistant.html">Eco-AI</a>
+    </nav>
+
+    <main class="dashboard-container">
+        <h2 class="section-title">Campus Sustainability Metrics</h2>
+
+        <div class="cards-grid">
+            <!-- Card 1: Power Saving -->
+            <div class="card glass-card" data-id="power">
+                <div class="card-content">
+                    <div class="icon-container">⚡</div>
+                    <h3>Power Saving</h3>
+                    <div class="preview-panel">
+                        <p>AI analysis suggests optimizing lighting can reduce energy usage by 20%.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Water Conservation -->
+            <div class="card glass-card" data-id="water">
+                <div class="card-content">
+                    <div class="icon-container">💧</div>
+                    <h3>Water Conservation</h3>
+                    <div class="preview-panel">
+                        <p>Smart sensors detected 3 leaks, saving potentially 500L/day.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Waste Recycling -->
+            <div class="card glass-card" data-id="waste">
+                <div class="card-content">
+                    <div class="icon-container">♻️</div>
+                    <h3>Waste Recycling</h3>
+                    <div class="preview-panel">
+                        <p>Recycling rates up by 15% this month due to new AI sorting bins.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Green Projects -->
+            <div class="card glass-card" data-id="projects">
+                <div class="card-content">
+                    <div class="icon-container">🌱</div>
+                    <h3>Green Projects</h3>
+                    <div class="preview-panel">
+                        <p>2 new solar panel installations approved for Block C roof.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Detailed View Modal -->
+    <div class="modal-overlay hidden" id="detailModal">
+        <div class="modal-content glass-card">
+            <button class="close-btn">&times;</button>
+            <div id="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

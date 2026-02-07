@@ -1,0 +1,185 @@
+/* Dashboard Layout */
+.dashboard-container {
+    padding: 80px 40px 40px;
+    /* Top padding for nav */
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    z-index: 1;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+    letter-spacing: -1px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    perspective: 1000px;
+}
+
+/* Card Styles */
+.card {
+    height: 350px;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.icon-container {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+}
+
+/* Hover Interactions */
+.card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(168, 255, 120, 0.2);
+    border-color: rgba(168, 255, 120, 0.4);
+    /* Neon green border glow */
+    z-index: 5;
+    /* Dominate neighbors */
+}
+
+/* Mute neighbors on hover (CSS only trick) */
+.cards-grid:hover .card:not(:hover) {
+    opacity: 0.6;
+    transform: scale(0.98);
+    filter: blur(2px);
+}
+
+/* Slide-out Preview Panel */
+.preview-panel {
+    height: 0;
+    opacity: 0;
+    overflow: hidden;
+    width: 80%;
+    transform: translateY(20px);
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.preview-panel p {
+    font-size: 0.95rem;
+    color: var(--text-dim);
+    line-height: 1.5;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card:hover .preview-panel {
+    height: auto;
+    /* Or a fixed max-height if animation acts weird */
+    max-height: 100px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card:hover .icon-container {
+    transform: scale(0.9) translateY(-10px);
+}
+
+/* Modal / Detailed View */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.modal-content {
+    width: 90%;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 20px;
+    transform: scale(0.8) translateY(20px);
+    transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    position: relative;
+    background: rgba(15, 32, 39, 0.85);
+    /* Darker, less transparent for readability */
+}
+
+.modal-overlay.active .modal-content {
+    transform: scale(1) translateY(0);
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    color: var(--text-white);
+    font-size: 2rem;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.close-btn:hover {
+    color: var(--neon-green);
+}
+
+/* Modal Inner Typography */
+.modal-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--neon-green);
+}
+
+.modal-text {
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Animation utilities */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

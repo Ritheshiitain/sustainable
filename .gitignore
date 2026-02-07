@@ -1,0 +1,14 @@
+# General
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+dist/
+build/
+*.log
+
+# Editor directories
+.vscode/
+.idea/
+*.zip
